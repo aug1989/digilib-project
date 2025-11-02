@@ -1,0 +1,16 @@
+[project]
+name = "digilib"
+version = "0.1.0"
+description = "Sistema de gerenciamento de biblioteca digital (CLI)"
+requires-python = ">=3.10"
+authors = [{name = "Biblioteca Universitária", email = "dev@example.com"}]
+readme = "README.md"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+digilib = "digilib.cli:main"
+
+[tool.pytest.ini_options]
+addopts = "-q"
+pythonpath = ["."]
