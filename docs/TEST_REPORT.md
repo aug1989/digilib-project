@@ -1,5 +1,6 @@
 # Relatório de Testes e Feedback — Digilib
-**Data:** 2025-11-02
+**Data:** 02-11-2025
+Autor: Alexandre Augsuto Chizzali
 
 ## 1. Escopo testado
 - [x] Listagem por tipo
@@ -10,8 +11,8 @@
 - [x] Menu interativo
 
 ## 2. Ambiente
-- SO:
-- Python:
+- SO: Google Colab (Python 3.12)
+- Python: (Python 3.12)
 - Dependências: pytest
 
 ## 3. Casos de teste (resumo)
